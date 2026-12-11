@@ -30,13 +30,13 @@ Background em pagamentos: NF-e/NFC-e, TEF, POS/PDV e noções de PCI-DSS.
 
 ```
 Cisco Networking Academy           █████████████░░░░░░░  63%
-TryHackMe — Jr Penetration Tester  ██████████████░░░░░░  70%
+TryHackMe — Jr Penetration Tester  ██████████████░░░░░░  71%
+TryHackMe — SOC Level 1            ██░░░░░░░░░░░░░░░░░░  11%
 Hacker101 CTF (bug bounty)         █████████░░░░░░░░░░░  12/26 pontos
 Linux e fundamentos de redes       ████████████████░░░░  80%
 ```
 
 ⏸️ CompTIA Security+ — preparação em espera, retomo depois do Cisco.
-⏭️ Próximo no TryHackMe: SOC Level 1, após concluir o Jr Penetration Tester.
 
 TryHackMe: rank 0xB Master · Top 2% · 82 salas concluídas.
 
