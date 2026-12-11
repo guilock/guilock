@@ -34,7 +34,7 @@ Background em pagamentos: NF-e/NFC-e, TEF, POS/PDV e noções de PCI-DSS.
 Cisco Networking Academy           █████████████░░░░░░░  63%
 TryHackMe — Jr Penetration Tester  ██████████████░░░░░░  71%
 TryHackMe — SOC Level 1            ██░░░░░░░░░░░░░░░░░░  11%
-Hacker101 CTF (bug bounty)         ████████████████░░░░  21/26 pontos
+Hacker101 CTF (bug bounty)         ████████████████████  33 pontos (meta de 26 atingida)
 Linux e fundamentos de redes       ████████████████░░░░  80%
 ```
 
