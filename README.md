@@ -1,3 +1,5 @@
+![Guilock — Redes · Linux · Segurança da Informação](banner.png)
+
 # Guilherme Souza da Silva
 
 **Analista Júnior · Redes · Segurança da Informação**
