@@ -34,7 +34,7 @@ Background em pagamentos: NF-e/NFC-e, TEF, POS/PDV e noções de PCI-DSS.
 Cisco Networking Academy           █████████████░░░░░░░  63%
 TryHackMe — Jr Penetration Tester  ██████████████░░░░░░  71%
 TryHackMe — SOC Level 1            ██░░░░░░░░░░░░░░░░░░  11%
-Hacker101 CTF (bug bounty)         █████████░░░░░░░░░░░  12/26 pontos
+Hacker101 CTF (bug bounty)         ████████████████░░░░  21/26 pontos
 Linux e fundamentos de redes       ████████████████░░░░  80%
 ```
 
@@ -55,7 +55,8 @@ Nível conforme o CV: C#, MySQL e SQL — intermediário · Python e Active Dire
 ## 📁 Projetos
 
 - ✅ [network-labs](https://github.com/guilock/network-labs) — labs de Packet Tracer: rede doméstica e NAT em roteador sem fio
-- ⏳ Em breve: linux-labs · ctf-writeups · homelab
+- ✅ [ctf-writeups](https://github.com/guilock/ctf-writeups) — writeups de CTF: Hacker101 Petshop Pro (preço, brute force, XSS armazenado)
+- ⏳ Em breve: linux-labs · homelab
 
 ## 📬 Contato
 
