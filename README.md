@@ -4,22 +4,27 @@
 
 **Analista Júnior · Redes · Segurança da Informação**
 
-> Busco minha primeira vaga júnior em **NOC, SOC ou como Analista de Redes**.
+> 🎯 Busco minha primeira vaga júnior em **NOC, SOC ou como Analista de Redes**.
 > Aprendo na prática: laboratórios, CTFs e documentação pública de tudo o que estudo.
 
-📍 Sapiranga, RS — Brasil · ✉️ [guilhermes.working@gmail.com](mailto:guilhermes.working@gmail.com) · 💻 [github.com/guilock](https://github.com/guilock) · 🎯 [tryhackme.com/p/ahorsewhithnoname](https://tryhackme.com/p/ahorsewhithnoname)
+📍 Sapiranga, RS — Brasil
+✉️ [guilhermes.working@gmail.com](mailto:guilhermes.working@gmail.com) · 💻 [github.com/guilock](https://github.com/guilock) · 🎯 [tryhackme.com/p/ahorsewhithnoname](https://tryhackme.com/p/ahorsewhithnoname)
 
 🟢 Analista Júnior @ Ticketlog · 🎯 NOC / SOC / Redes júnior · 📡 Aprendendo em público
+
+---
 
 ## 💼 Atualmente
 
 **Analista Júnior — Ticketlog** · desde mar/2025
 
-- Acompanhamento de estabelecimentos sobre o uso de APIs de integração
-- Relatórios em Excel e Power BI sobre integração via API
-- Identificação de erros e atrasos com Postman
+- 📡 Acompanhamento de estabelecimentos sobre o uso de APIs de integração
+- 📊 Relatórios em Excel e Power BI sobre integração via API
+- 🔍 Identificação de erros e atrasos com Postman
 
-Background em pagamentos: NF-e/NFC-e, TEF, POS/PDV e noções de PCI-DSS.
+💳 Background em pagamentos: NF-e/NFC-e, TEF, POS/PDV e noções de PCI-DSS.
+
+---
 
 ## 📊 Progresso
 
@@ -38,9 +43,10 @@ Hacker101 CTF (bug bounty)         ███████████████
 Linux e fundamentos de redes       ████████████████░░░░  80%
 ```
 
-⏸️ CompTIA Security+ — preparação em espera, retomo depois do Cisco.
+🏆 TryHackMe: rank 0xB Master · Top 2% · 82 salas concluídas
+⏸️ CompTIA Security+ — preparação em espera, retomo depois do Cisco
 
-TryHackMe: rank 0xB Master · Top 2% · 82 salas concluídas.
+---
 
 ## 🧰 Ferramentas
 
@@ -50,13 +56,17 @@ TryHackMe: rank 0xB Master · Top 2% · 82 salas concluídas.
 - 📋 **Reportar e integrar** — Excel · Power BI · Postman · REST APIs
 - 🧠 **Frameworks** — OWASP Top 10 · MITRE ATT&CK · TCP/IP · PCI-DSS (fundamentos)
 
-Nível conforme o CV: C#, MySQL e SQL — intermediário · Python e Active Directory — básico.
+📌 Nível conforme o CV: C#, MySQL e SQL — intermediário · Python e Active Directory — básico
+
+---
 
 ## 📁 Projetos
 
 - ✅ [network-labs](https://github.com/guilock/network-labs) — labs de Packet Tracer: rede doméstica e NAT em roteador sem fio
-- ✅ [ctf-writeups](https://github.com/guilock/ctf-writeups) — writeups de CTF: Hacker101 Petshop Pro (preço, brute force, XSS armazenado)
+- ✅ [ctf-writeups](https://github.com/guilock/ctf-writeups) — writeups: Hacker101 Petshop Pro (preço, brute force, XSS) · PortSwigger Academy (enumeração por timing)
 - ⏳ Em breve: linux-labs · homelab
+
+---
 
 ## 📬 Contato
 
