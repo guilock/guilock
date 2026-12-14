@@ -36,9 +36,9 @@ Cisco Networking Academy           █████████████░░
 TryHackMe — Jr Penetration Tester  ██████████████░░░░░░  71%
 TryHackMe — SOC Level 1            ██░░░░░░░░░░░░░░░░░░  11%
 Hacker101 CTF                      ████████████████████  33 pts
-PortSwigger Academy (geral)        █░░░░░░░░░░░░░░░░░░░  4% · 13/279 labs
+PortSwigger Academy (geral)        █░░░░░░░░░░░░░░░░░░░  5% · 15/279 labs
 PortSwigger — Access Control       ███████████████░░░░░  10/13 labs
-PortSwigger — Authentication       ████░░░░░░░░░░░░░░░░  3/14 labs
+PortSwigger — Authentication       ███████░░░░░░░░░░░░░  5/14 labs
 ```
 
 🏆 TryHackMe **0xB Master · Top 2% · 82 salas** · ✅ Pre Security e Cyber Security 101 concluídos
