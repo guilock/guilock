@@ -1,66 +1,66 @@
-![Guilock — Redes · Linux · Segurança da Informação](banner.png)
+![Guilock — Networking · Linux · Information Security](banner.png)
 
-# Guilherme — Redes · NOC · SOC (júnior)
+# Guilherme — Networking · NOC · SOC (junior)
 
-🟢 **Disponível:** remoto/híbrido · diurno e noturno (incl. 12x36) · 📍 Sapiranga, RS
+🟢 **Available:** remote/hybrid · day and night shifts (incl. 12x36) · 📍 Sapiranga, RS, Brazil
 ✉️ [guilhermes.working@gmail.com](mailto:guilhermes.working@gmail.com)
 
 ---
 
-## 📌 Resumo
+## 📌 Summary
 
-Analista Júnior em **empresa de meios de pagamento** (desde mar/2025) — operações e integrações via API.
-**Foco de carreira:** NOC / SOC N1 / Analista de Redes Jr. → segurança de redes e de pagamentos (PCI-DSS).
+Junior Analyst at a **payments company** (since Mar 2025) — API operations and integrations.
+**Career focus:** NOC / SOC L1 / Junior Network Analyst → network and payments security (PCI-DSS).
 
 ---
 
-## 🧰 Habilidades
+## 🧰 Skills
 
-| Área | Tecnologias | Nível |
+| Area | Technologies | Level |
 |---|---|---|
-| 🌐 Redes | TCP/IP · IPv4/subnetting · VLANs · NAT/DHCP/DNS · Packet Tracer | Em formação (Cisco 63%) |
-| 🔍 Diagnóstico | Wireshark · Nmap · Tcpdump | Prática em labs |
-| 🛡️ Segurança ofensiva | Burp Suite · Gobuster · ffuf · Hydra · SQLmap · John | Prática em labs/CTF |
-| 🐧 Sistemas | Linux (Parrot/Kali) · Bash · Windows · Active Directory | Básico–intermediário |
-| 💻 Linguagens/dados | C# · SQL · MySQL | Intermediário |
-| 💻 Linguagens/dados | Python | Básico |
-| 📊 Relatórios/integração | Excel · Power BI · Postman · APIs REST | Avançado |
-| 💳 Pagamentos | NF-e/NFC-e · TEF · POS/PDV · PCI-DSS (fundamentos) | Experiência profissional |
+| 🌐 Networking | TCP/IP · IPv4/subnetting · VLANs · NAT/DHCP/DNS · Packet Tracer | In progress (Cisco 63%) |
+| 🔍 Diagnostics | Wireshark · Nmap · Tcpdump | Hands-on in labs |
+| 🛡️ Offensive security | Burp Suite · Gobuster · ffuf · Hydra · SQLmap · John | Hands-on in labs/CTFs |
+| 🐧 Systems | Linux (Parrot/Kali) · Bash · Windows · Active Directory | Basic–intermediate |
+| 💻 Languages/data | C# · SQL · MySQL | Intermediate |
+| 💻 Languages/data | Python | Basic |
+| 📊 Reporting/integration | Excel · Power BI · Postman · REST APIs | Advanced |
+| 💳 Payments | NF-e/NFC-e · TEF · POS/PDV · PCI-DSS (fundamentals) | Professional experience |
 
 ---
 
-## 📊 Formação em andamento
+## 📊 Training in progress
 
 ```
 Cisco Networking Academy           █████████████░░░░░░░  63%
 TryHackMe — Jr Penetration Tester  ██████████████░░░░░░  71%
 TryHackMe — SOC Level 1            ██░░░░░░░░░░░░░░░░░░  11%
 Hacker101 CTF                      ████████████████████  33 pts
-PortSwigger Academy (geral)        █░░░░░░░░░░░░░░░░░░░  5% · 15/279 labs
+PortSwigger Academy (overall)      █░░░░░░░░░░░░░░░░░░░  5% · 15/279 labs
 PortSwigger — Access Control       ███████████████░░░░░  10/13 labs
 PortSwigger — Authentication       ███████░░░░░░░░░░░░░  5/14 labs
 ```
 
-🏆 TryHackMe **0xB Master · Top 2% · 82 salas** · ✅ Pre Security e Cyber Security 101 concluídos
+🏆 TryHackMe **0xB Master · Top 2% · 82 rooms** · ✅ Pre Security and Cyber Security 101 completed
 
 ---
 
-## 📁 Portfólio
+## 📁 Portfolio
 
-| Repositório | Conteúdo |
+| Repository | Content |
 |---|---|
-| 🖧 [network-labs](https://github.com/guilock/network-labs) | Labs Cisco Packet Tracer: rede doméstica, NAT em roteador sem fio |
-| 📝 [ctf-writeups](https://github.com/guilock/ctf-writeups) | Writeups técnicos (método + erros + correção): Hacker101 · PortSwigger |
-| ⏳ linux-labs · homelab | Em breve |
+| 🖧 [network-labs](https://github.com/guilock/network-labs) | Cisco Packet Tracer labs: home network, NAT on a wireless router |
+| 📝 [ctf-writeups](https://github.com/guilock/ctf-writeups) | Technical writeups (method + mistakes + fix): Hacker101 · PortSwigger |
+| ⏳ linux-labs · homelab | Coming soon |
 
 ---
 
-## 🗺️ Direção
+## 🗺️ Direction
 
-**NOC/SOC/Redes Jr.** → **Segurança de redes** → **Segurança de pagamentos (PCI-DSS)**
+**Junior NOC/SOC/Networking** → **Network security** → **Payments security (PCI-DSS)**
 
 ---
 
-## 📬 Contato
+## 📬 Contact
 
 **✉️ [guilhermes.working@gmail.com](mailto:guilhermes.working@gmail.com)** · 🎯 [TryHackMe](https://tryhackme.com/p/ahorsewhithnoname)
