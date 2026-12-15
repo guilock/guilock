@@ -35,7 +35,7 @@ Junior Analyst at a **payments company** (since Mar 2025) — API operations and
 Cisco Networking Academy           █████████████░░░░░░░  63%
 TryHackMe — Jr Penetration Tester  ██████████████░░░░░░  71%
 TryHackMe — SOC Level 1            ██░░░░░░░░░░░░░░░░░░  11%
-Hacker101 CTF                      ████████████████████  33 pts
+Hacker101 CTF                      ████████████████████  37 pts
 PortSwigger Academy (overall)      █░░░░░░░░░░░░░░░░░░░  5% · 15/279 labs
 PortSwigger — Access Control       ███████████████░░░░░  10/13 labs
 PortSwigger — Authentication       ███████░░░░░░░░░░░░░  5/14 labs
