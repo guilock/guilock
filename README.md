@@ -9,8 +9,11 @@
 
 ## 📌 Summary
 
-Junior Analyst at a **payments company** (since Mar 2025) — API operations and integrations.
-**Career focus:** NOC / SOC L1 / Junior Network Analyst → network and payments security (PCI-DSS).
+Junior Analyst at a **payments company** (since Mar 2025). My day job is API operations: I validate merchant integrations in Postman, build the Excel and Power BI reporting behind them, and follow up with merchants until an integration is actually live.
+
+The repos below are the other half of my work: networking labs, web-security labs and CTFs, written up as case notes — the problem I faced, what I checked, what I did, and the evidence that settled it.
+
+**Direction:** NOC / SOC L1 / Junior Network Analyst → network and payments security (PCI-DSS).
 
 ---
 
