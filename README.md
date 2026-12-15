@@ -15,7 +15,7 @@ The repos below are the other half of my work: networking labs, web-security lab
 
 **Direction:** NOC / SOC L1 / Junior Network Analyst → network and payments security (PCI-DSS).
 
-**Education:** Information Security degree (Tecnólogo, distance learning) in progress at Gran Faculdade — started 2026, expected completion 2029.
+**Education:** Information Security degree in progress at Gran Faculdade (distance learning) — started 2026, expected completion 2029.
 
 ---
 
