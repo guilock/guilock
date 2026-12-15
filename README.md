@@ -2,7 +2,7 @@
 
 # Guilherme — Networking · NOC · SOC (junior)
 
-🟢 **Available:** remote/hybrid · day and night shifts (incl. 12x36) · 📍 Sapiranga, RS, Brazil
+🟢 **Available:** available for any shift schedule and rotation · hybrid or remote · 📍 Sapiranga, RS, Brazil
 ✉️ [guilhermes.working@gmail.com](mailto:guilhermes.working@gmail.com)
 
 ---
