@@ -24,8 +24,9 @@ The repos below are the other half of my work: networking labs, web-security lab
 | Area | Technologies | Level |
 |---|---|---|
 | 🌐 Networking | TCP/IP · IPv4/subnetting · VLANs · NAT/DHCP/DNS · Packet Tracer | In progress (Cisco 63%) |
-| 🔍 Diagnostics | Wireshark · Nmap · Tcpdump | Hands-on in labs |
-| 🛡️ Offensive security | Burp Suite · Gobuster · ffuf · Hydra · SQLmap · John | Hands-on in labs/CTFs |
+| 🔍 Diagnostics | Wireshark · Nmap · Tcpdump · CyberChef | Hands-on in labs |
+| 🔵 Blue Team / SOC | SIEM concepts · Alert Triage · Log Analysis · Firewall & IDS fundamentals · Linux Forensics | Hands-on (TryHackMe) |
+| 🛡️ Offensive / Web | Burp Suite · Gobuster · ffuf · Hydra · SQLmap · John · OWASP Top 10 · API Pentesting | Hands-on in labs/CTFs |
 | 🐧 Systems | Linux (Parrot/Kali) · Bash · Windows · Active Directory | Basic–intermediate |
 | 💻 Languages/data | C# · SQL · MySQL | Intermediate |
 | 💻 Languages/data | Python | Basic |
@@ -46,7 +47,7 @@ PortSwigger — Access Control       ██████████████�
 PortSwigger — Authentication       ███████░░░░░░░░░░░░░  5/14 labs
 ```
 
-🏆 TryHackMe **0xB Master · Top 2% · 82 rooms** · ✅ Pre Security and Cyber Security 101 completed
+🏆 TryHackMe **0xB Master · Top 2% · 162 rooms · 25 badges · 82-day best streak** · ✅ Pre Security and Cyber Security 101 completed
 
 ---
 
