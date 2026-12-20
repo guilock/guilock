@@ -1,72 +1,72 @@
-![Guilock — Networking · Linux · Information Security](banner.png)
+![Guilock — Redes · Linux · Segurança da Informação](banner.png)
 
-# Guilherme — Networking · NOC · SOC (junior)
+# Guilherme — Redes · NOC · SOC (júnior)
 
-🟢 **Available:** available for any shift schedule and rotation · hybrid or remote · 📍 Sapiranga, RS, Brazil
+🟢 **Disponível:** aceito qualquer escala e turno · híbrido ou remoto · 📍 Sapiranga, RS, Brasil
 ✉️ [guilhermes.working@gmail.com](mailto:guilhermes.working@gmail.com)
 
 ---
 
-## 📌 Summary
+## 📌 Resumo
 
-Junior Analyst at a **payments company** (since Mar 2025). My day job is API operations: I validate merchant integrations in Postman, build the Excel and Power BI reporting behind them, and follow up with merchants until an integration is actually live.
+Analista Júnior em uma **empresa de pagamentos** (desde mar/2025). Meu trabalho do dia a dia é operação de APIs: valido integrações de estabelecimentos no Postman, construo os relatórios de Excel e Power BI por trás delas e acompanho os estabelecimentos até a integração estar realmente no ar.
 
-The repos below are the other half of my work: networking labs, web-security labs and CTFs, written up as case notes — the problem I faced, what I checked, what I did, and the evidence that settled it.
+Os repositórios abaixo são a outra metade do meu trabalho: labs de redes, labs de segurança web e CTFs, registrados como notas de caso — o problema que eu enfrentei, o que eu verifiquei, o que eu fiz e a evidência que resolveu.
 
-**Direction:** NOC / SOC L1 / Junior Network Analyst → network and payments security (PCI-DSS).
+**Direção:** NOC / SOC L1 / Analista de Redes Júnior → segurança de redes e de pagamentos (PCI-DSS).
 
-**Education:** Information Security degree in progress at Gran Faculdade (distance learning) — started 2026, expected completion 2029.
+**Formação:** Segurança da Informação em andamento na Gran Faculdade (EAD) — início em 2026, conclusão prevista para 2029.
 
 ---
 
-## 🧰 Skills
+## 🧰 Habilidades
 
-| Area | Technologies | Level |
+| Área | Tecnologias | Nível |
 |---|---|---|
-| 🌐 Networking | TCP/IP · IPv4/subnetting · VLANs · NAT/DHCP/DNS · Packet Tracer | In progress (Cisco 63%) |
-| 🔍 Diagnostics | Wireshark · Nmap · Tcpdump · CyberChef | Hands-on in labs |
-| 🔵 Blue Team / SOC | SIEM concepts · Alert Triage · Log Analysis · Firewall & IDS fundamentals · Linux Forensics | Hands-on (TryHackMe) |
-| 🛡️ Offensive / Web | Burp Suite · Gobuster · ffuf · Hydra · SQLmap · John · OWASP Top 10 · API Pentesting | Hands-on in labs/CTFs |
-| 🐧 Systems | Linux (Parrot/Kali) · Bash · Windows · Active Directory | Basic–intermediate |
-| 💻 Languages/data | C# · SQL · MySQL | Intermediate |
-| 💻 Languages/data | Python | Basic |
-| 📊 Reporting/integration | Excel · Power BI · Postman · REST APIs | Advanced |
-| 💳 Payments | NF-e/NFC-e · TEF · POS/PDV · PCI-DSS (fundamentals) | Professional experience |
+| 🌐 Redes | TCP/IP · IPv4/subnetting · VLANs · NAT/DHCP/DNS · Packet Tracer | Em andamento (Cisco 63%) |
+| 🔍 Diagnóstico | Wireshark · Nmap · Tcpdump · CyberChef | Prática em labs |
+| 🔵 Blue Team / SOC | Conceitos de SIEM · Triagem de alertas · Análise de logs · Fundamentos de firewall e IDS · Forense em Linux | Prática (TryHackMe) |
+| 🛡️ Ofensiva / Web | Burp Suite · Gobuster · ffuf · Hydra · SQLmap · John · OWASP Top 10 · Pentest de API | Prática em labs/CTFs |
+| 🐧 Sistemas | Linux (Parrot/Kali) · Bash · Windows · Active Directory | Básico–intermediário |
+| 💻 Linguagens/dados | C# · SQL · MySQL | Intermediário |
+| 💻 Linguagens/dados | Python | Básico |
+| 📊 Relatórios/integração | Excel · Power BI · Postman · APIs REST | Avançado |
+| 💳 Pagamentos | NF-e/NFC-e · TEF · POS/PDV · PCI-DSS (fundamentos) | Experiência profissional |
 
 ---
 
-## 📊 Training in progress
+## 📊 Formação em andamento
 
 ```
 Cisco Networking Academy           █████████████░░░░░░░  63%
 TryHackMe — Jr Penetration Tester  ██████████████░░░░░░  71%
 TryHackMe — SOC Level 1            ██░░░░░░░░░░░░░░░░░░  11%
 Hacker101 CTF                      ████████████████████  37 pts
-PortSwigger Academy (overall)      █░░░░░░░░░░░░░░░░░░░  5% · 15/279 labs
+PortSwigger Academy (geral)        █░░░░░░░░░░░░░░░░░░░  5% · 15/279 labs
 PortSwigger — Access Control       ███████████████░░░░░  10/13 labs
 PortSwigger — Authentication       ███████░░░░░░░░░░░░░  5/14 labs
 ```
 
-🏆 TryHackMe **0xB Master · Top 2% · 162 rooms · 25 badges · 82-day best streak** · ✅ Pre Security and Cyber Security 101 completed
+🏆 TryHackMe **0xB Master · Top 2% · 162 salas · 25 badges · melhor sequência de 82 dias** · ✅ Pre Security e Cyber Security 101 concluídos
 
 ---
 
-## 📁 Portfolio
+## 📁 Portfólio
 
-| Repository | Content |
+| Repositório | Conteúdo |
 |---|---|
-| 🖧 [network-labs](https://github.com/guilock/network-labs) | Cisco Packet Tracer labs: home network, NAT on a wireless router |
-| 📝 [ctf-writeups](https://github.com/guilock/ctf-writeups) | Technical writeups (method + mistakes + fix): Hacker101 · PortSwigger |
-| ⏳ linux-labs · homelab | Coming soon |
+| 🖧 [network-labs](https://github.com/guilock/network-labs) | Labs de Cisco Packet Tracer: rede doméstica, NAT em roteador sem fio |
+| 📝 [ctf-writeups](https://github.com/guilock/ctf-writeups) | Writeups técnicos (método + erros + correção): Hacker101 · PortSwigger |
+| ⏳ linux-labs · homelab | Em breve |
 
 ---
 
-## 🗺️ Direction
+## 🗺️ Direção
 
-**Junior NOC/SOC/Networking** → **Network security** → **Payments security (PCI-DSS)**
+**NOC/SOC/Redes júnior** → **Segurança de redes** → **Segurança de pagamentos (PCI-DSS)**
 
 ---
 
-## 📬 Contact
+## 📬 Contato
 
 **✉️ [guilhermes.working@gmail.com](mailto:guilhermes.working@gmail.com)** · 🎯 [TryHackMe](https://tryhackme.com/p/ahorsewhithnoname)
