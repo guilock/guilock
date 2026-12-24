@@ -23,7 +23,7 @@ Os repositórios abaixo são a outra metade do meu trabalho: labs de redes, labs
 
 | Área | Tecnologias | Nível |
 |---|---|---|
-| 🌐 Redes | TCP/IP · IPv4/subnetting · VLANs · NAT/DHCP/DNS · Packet Tracer | Em andamento (Cisco 63%) |
+| 🌐 Redes | TCP/IP · IPv4/subnetting · VLANs · NAT/DHCP/DNS · Packet Tracer | Concluído — Cisco Networking Basics (dez/2026) |
 | 🔍 Diagnóstico | Wireshark · Nmap · Tcpdump · CyberChef | Prática em labs |
 | 🔵 Blue Team / SOC | Conceitos de SIEM · Triagem de alertas · Análise de logs · Fundamentos de firewall e IDS · Forense em Linux | Prática (TryHackMe) |
 | 🛡️ Ofensiva / Web | Burp Suite · Gobuster · ffuf · Hydra · SQLmap · John · OWASP Top 10 · Pentest de API | Prática em labs/CTFs |
@@ -38,7 +38,7 @@ Os repositórios abaixo são a outra metade do meu trabalho: labs de redes, labs
 ## 📊 Formação em andamento
 
 ```
-Cisco Networking Academy           █████████████░░░░░░░  63%
+Cisco Networking Academy           ████████████████████  100% ✅ concluído (dez/2026)
 TryHackMe — Jr Penetration Tester  ██████████████░░░░░░  71%
 TryHackMe — SOC Level 1            ██░░░░░░░░░░░░░░░░░░  11%
 Hacker101 CTF                      ████████████████████  37 pts
